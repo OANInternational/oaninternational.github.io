@@ -1,6 +1,30 @@
 import { Event } from "@/components/event-preview/event-preview.component";
 
 export const NEXT_EVENTS_FR: Event[] = [
+  {
+    title: "Marché solidaire de Hanaera",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Retrouvez notre stand d'information et les produits Nikarit. Chaque achat soutient les coopératives de femmes productrices de karité de Nikki (Bénin).",
+    date: "11 et 12 décembre 2026",
+    price: "Entrée libre",
+  },
+  {
+    title: "Marché solidaire de l'Hôpital La Paz",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Retrouvez-nous avec les produits Nikarit au marché solidaire de l'Hôpital Universitaire La Paz.",
+    date: "11 décembre 2026",
+    price: "Entrée libre",
+  },
+  {
+    title: "Marché solidaire de la paroisse Nuestra Señora de Guadalupe",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Marché de Noël solidaire organisé par le Groupe d'Action Sociale (GAS) de la paroisse. Calle de Puerto Rico, 1 (Chamartín, Madrid).",
+    date: "13 décembre 2026, 11:00 - 14:30",
+    price: "Entrée libre",
+  },
   // {
   //   title: "Concert Solidaire OAN International",
   //   imageUrl: "/oan-web-053.jpg",

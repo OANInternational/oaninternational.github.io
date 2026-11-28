@@ -26,8 +26,6 @@ También participamos en el mercadillo solidario del Hospital La Paz.
 
 El tradicional Mercadillo Solidario de Navidad de la parroquia reúne a decenas de ONG y asociaciones con las que colabora durante todo el año. OAN International estará allí con su stand.
 
-![Productos Nikarit y stand de OAN International](/oan-web-057.jpg)
-
 ## Un regalo con impacto
 
 Los productos de Nikarit son cosmética natural elaborada con manteca de karité de comercio justo: un regalo de Navidad que, además, apoya directamente a las comunidades productoras. ¡Te esperamos!
