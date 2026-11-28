@@ -1,6 +1,30 @@
 import { Event } from "@/components/event-preview/event-preview.component";
 
 export const NEXT_EVENTS_ES: Event[] = [
+  {
+    title: "Mercadillo Solidario de Hanaera",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Estaremos con nuestro puesto informativo y los productos de Nikarit. Cada compra apoya a las cooperativas de mujeres productoras de karité de Nikki (Benín).",
+    date: "11 y 12 de diciembre de 2026",
+    price: "Entrada libre",
+  },
+  {
+    title: "Mercadillo Solidario del Hospital La Paz",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Encuéntranos con los productos de Nikarit en el mercadillo solidario del Hospital Universitario La Paz.",
+    date: "11 de diciembre de 2026",
+    price: "Entrada libre",
+  },
+  {
+    title: "Mercadillo Solidario de la Parroquia Nuestra Señora de Guadalupe",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Mercadillo benéfico de Navidad organizado por el Grupo de Acción Social (GAS) de la parroquia. Calle de Puerto Rico, 1 (Chamartín, Madrid).",
+    date: "13 de diciembre de 2026, 11:00 - 14:30",
+    price: "Entrada libre",
+  },
   // {
   //   title: "Concierto Solidario OAN International",
   //   imageUrl: "/oan-web-053.jpg",

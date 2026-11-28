@@ -1,6 +1,30 @@
 import { Event } from "@/components/event-preview/event-preview.component";
 
 export const NEXT_EVENTS_EN: Event[] = [
+  {
+    title: "Hanaera Charity Market",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Visit our information stand and the Nikarit products. Every purchase supports the women's shea butter cooperatives of Nikki (Benin).",
+    date: "December 11–12, 2026",
+    price: "Free entry",
+  },
+  {
+    title: "Hospital La Paz Charity Market",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Find us with the Nikarit products at the charity market of Hospital Universitario La Paz.",
+    date: "December 11, 2026",
+    price: "Free entry",
+  },
+  {
+    title: "Nuestra Señora de Guadalupe Parish Charity Market",
+    imageUrl: "/oan-web-056.jpg",
+    description:
+      "Christmas charity market organised by the parish's Social Action Group (GAS). Calle de Puerto Rico, 1 (Chamartín, Madrid).",
+    date: "December 13, 2026, 11:00 - 14:30",
+    price: "Free entry",
+  },
   // {
   //   title: "OAN International Charity Concert",
   //   imageUrl: "/oan-web-053.jpg",
