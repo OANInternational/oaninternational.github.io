@@ -9,6 +9,13 @@ export const PRESS_ARTICLES_ES: Article[] = [
     link: "https://www.corresponsables.com/actualidad/premio-ayuda-solidaria-de-la-fundacion-prandi-2025-a-un-proyecto-para-reducir-la-malnutricion-y-mejorar-la-salud-infantil-en-benin/",
   },
   {
+    title: `"Un proyecto para reducir la malnutrición y mejorar la salud infantil en Benin se hace con el premio Ayuda Solidaria de la Fundación Prandi"`,
+    imageUrl: "/logos/gaceta-medica-logo.jpg",
+    description: "",
+    date: "29 octubre 2025",
+    link: "https://gacetamedica.com/investigacion/rsc/proyecto-reducir-malnutricion-mejorar-salud-infantil-benin-premio-ayuda-solidaria-fundacion-prandi/",
+  },
+  {
     title: `"Pozuelo entrega los Premios Iniciativa que reconocer el esfuerzo y el emprendimiento"`,
     imageUrl: "/logos/diario-de-pozuelo-logo.png",
     description: "",
